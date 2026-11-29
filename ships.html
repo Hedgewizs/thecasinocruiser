@@ -107,6 +107,18 @@
     <div id="program-cards" class="program-grid" aria-live="polite"></div>
   </section>
 
+  <section id="comp-ev-bridge">
+    <h2>Comp-EV bridge contract</h2>
+    <p>Each card links to the hub’s Comp-EV bridge at <code>https://iamthecasino.com/articles/casino/advantage-plays.html#comp-ev-bridge</code>. When a verified annual tier threshold can be converted on the same measurement basis, the link carries two query parameters:</p>
+    <ul>
+      <li><code>compCoinIn</code> — coin-in in <strong>US dollars</strong> (USD), not points, credits or trips.</li>
+      <li><code>compHouseEdge</code> — house edge in <strong>percentage points</strong> (for example, <code>8.0</code> means 8.00%), not a dollar amount.</li>
+    </ul>
+    <p>The full contract is <code>?compCoinIn=...&amp;compHouseEdge=...#comp-ev-bridge</code>. The bridge opens on the hub; this directory does not host or duplicate the calculator.</p>
+    <div class="callout"><strong>Annual, not per trip.</strong> The prefilled <code>compCoinIn</code> is the annual tier threshold converted to coin-in — for example, Royal Caribbean Prime: 2,500 Tier Credits × $5 coin-in per Tier Credit = $12,500 annual coin-in. It is not a per-cruise or per-trip requirement. A single sailing’s play is only a share of that annual figure, not a pass/fail trip target.</div>
+    <p><strong>Assumptions are explicit.</strong> The house-edge value is always an illustrative slots/paytable assumption used by the hub calculator, never a rate published by the cruise line. The edge and the annual-basis sentence appear next to each prefilled link. Where official sources conflict or no conversion is published (Celebrity, Carnival, Princess), the link opens in manual-input mode with no query parameters, and the card says so.</p>
+  </section>
+
   <section id="ship-directory">
     <h2>Ship directory</h2>
     <p>Ship names come from the site’s existing <code>data/ships.json</code> roster. A ship is only marked as having a program-specific comp term when the operator’s page attributes that term to the ship. Everything else is program-level context, not a ship-specific rule.</p>
@@ -117,6 +129,8 @@
       <input id="ship-search" type="search" placeholder="Ship name…" autocomplete="off">
       <span class="ship-count" id="ship-count"></span>
     </div>
+    <div class="callout"><strong>Ship rules are operational.</strong> Casino hours, table minimums, which tables are rated, and smoking rules can change by ship and sailing. A “Reported — Verify Onboard” label is not a promise of current conditions; confirm the rules at the casino desk before you play. If a term is not published, it stays <strong>Unavailable</strong> here rather than being estimated.</div>
+    <p class="ship-help">Need a ship-specific answer? <a href="mailto:contact@iamthecasino.com?subject=Ship%20casino%20rules%20question&amp;body=Ship%3A%20%0ASailing%20date%3A%20%0AQuestion%3A%20">Email a prefilled ship-rules question</a> — include the ship and sailing date so the reply can be specific.</p>
     <div class="ship-table-wrap">
       <table class="ship-table">
         <thead><tr><th>Line</th><th>Ship</th><th>Guests</th><th>Program</th><th>Ship-specific comp terms</th></tr></thead>
@@ -126,7 +140,7 @@
   </section>
 
   <section class="newsletter-cta" id="newsletter">
-    <h2>Offline Casino AP Cheat Sheet &amp; Comp Cruise Deals</h2>
+    <h2>Offline Casino AP Cheat Sheet & Comp Cruise Deals</h2>
     <p>This is the existing newsletter CTA, not a new subscriber asset. It points to the same public Substack channel already used on the hub. The letter covers offline casino advantage-play notes and comp cruise deals; no new list, endpoint or downloadable file is invented here.</p>
     <a class="btn" href="https://iamthecasinocombethehouse.substack.com/" target="_blank" rel="noopener">Open the existing newsletter</a>
     <p class="fine">If you are reading this page offline, the directory still works. The newsletter link is optional and opens only when you have a connection.</p>
@@ -162,7 +176,10 @@
 
   function el(tag, attrs, text){
     var n = document.createElement(tag);
-    if (attrs) Object.keys(attrs).forEach(function(k){ n.setAttribute(k, attrs[k]); });
+    if (attrs) Object.keys(attrs).forEach(function(k){
+      if (k === "className") n.className = attrs[k];
+      else n.setAttribute(k, attrs[k]);
+    });
     if (text !== undefined && text !== null) n.textContent = text;
     return n;
   }
