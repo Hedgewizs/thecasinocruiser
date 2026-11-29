@@ -1,6 +1,6 @@
 /* Port database for the Casino Cruiser Port Day Planner.
-   30 cruise ports + 2 embarkation ports. Coordinates feed Open-Meteo
-   (free, no key) for live weather. merch: Printify product URL when live. */
+   30 cruise ports + 2 embarkation ports. Coordinates drive the static
+   schematic locator. merch: Printify product URL when live. */
 const PORTS = [
  // Caribbean
  {id:"cozumel", name:"Cozumel", country:"Mexico", region:"Caribbean", lat:20.51, lon:-86.95, merch:null,

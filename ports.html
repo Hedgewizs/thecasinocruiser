@@ -14,7 +14,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Port Day Planner — The Casino Cruiser</title>
-<meta name="description" content="Pick any major cruise port and date: live weather forecast plus what to actually do with your port day.">
+<meta name="description" content="Pick any major cruise port and date: what to actually do with your port day, plus a schematic locator.">
 <link rel="stylesheet" href="styles.css?v=4">
 <style>
 .planner-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:24px 0}
@@ -46,9 +46,10 @@
 .wx-note{background:#f4f7fa;border-radius:10px;padding:14px 18px;margin-top:20px;font-size:.95rem;color:#444}
 .sea-card{opacity:.75}
 .loading{color:#666;font-style:italic;margin-top:20px}
-.map-wrap{position:relative;background:#eef2f7;border:1px solid #ddd;border-radius:10px;overflow:hidden;margin:12px 0}
-.map-wrap .map-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#666;margin:0;font-size:.95rem}
-.map-wrap .port-map{display:block;border:0;width:100%;height:280px;background:transparent}
+.map-static{background:#f4f7fa;border:1px solid #ddd;border-radius:10px;overflow:hidden;margin:12px 0}
+.map-grid{position:relative;height:220px;background-color:#f4f7fa;background-image:linear-gradient(#dbe4ee 1px,transparent 1px),linear-gradient(90deg,#dbe4ee 1px,transparent 1px);background-size:100% 25%,25% 100%}
+.map-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:#c0392b;border:2px solid #fff;box-shadow:0 0 0 2px #c0392b;transform:translate(-50%,-50%)}
+.map-note{margin:0;padding:8px 12px;font-size:.8rem;color:#666;border-top:1px solid #e3e3e3;background:#fafafa}
 @media(max-width:640px){.planner-controls{flex-direction:column;align-items:stretch}.planner-controls label,.planner-controls select,.planner-controls input{min-width:0;width:100%}.planner-controls .btn{width:100%;text-align:center}}
 
 </style>
@@ -79,7 +80,7 @@
 
 <header class="hero"><div class="wrap">
   <h1>Port Day <em>Planner</em>.</h1>
-  <p>Pick a port and a date — get the live weather forecast plus what to actually do with your hours ashore. Built for cruisers who plan around the all-aboard time.</p>
+  <p>Pick a port and a date — get what to actually do with your hours ashore. Built for cruisers who plan around the all-aboard time.</p>
 </div></header>
 
 <section class="section"><div class="wrap">
@@ -121,61 +122,26 @@ const regionOrder = ["Caribbean","Alaska","Mexican Riviera","Mediterranean","Nor
   $("port-date").value = d.toISOString().slice(0,10);
 })();
 
-async function fetchWx(lat, lon, dateStr){
-  const today = new Date(); today.setHours(0,0,0,0);
-  const target = new Date(dateStr + "T00:00:00");
-  const diff = Math.round((target - today) / 86400000);
-  if (diff < -2 || diff > 16) return null;
-  // 5-day window: 2 days before through 2 days after
-  const s = new Date(target); s.setDate(s.getDate() - 2);
-  const e = new Date(target); e.setDate(e.getDate() + 2);
-  const fmt = d => d.toISOString().slice(0, 10);
-  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,weathercode&start_date=${fmt(s)}&end_date=${fmt(e)}&temperature_unit=celsius&wind_speed_unit=mph&timezone=auto`;
-  const r = await fetch(url);
-  if (!r.ok) throw new Error("weather fetch failed");
-  const j = await r.json();
-  const d = j.daily;
-  const days = d.time.map((t, i) => ({
-    date: t,
-    hi: Math.round(d.temperature_2m_max[i]), lo: Math.round(d.temperature_2m_min[i]),
-    rain: d.precipitation_probability_max[i], wind: Math.round(d.wind_speed_10m_max[i]),
-    code: d.weathercode[i],
-    isTarget: t === dateStr
-  }));
-  return {days, type: "forecast"};
+function locatorHtml(port){
+  const lat = port.lat, lon = port.lon;
+  if (lat == null || lon == null) return `<div class="map-static"><p class="map-note">Location coordinates unavailable.</p></div>`;
+  const x = ((lon + 180) / 360 * 100).toFixed(2);
+  const y = ((90 - lat) / 180 * 100).toFixed(2);
+  return `<div class="map-static" role="img" aria-label="Schematic locator for ${port.name} at ${lat.toFixed(2)}, ${lon.toFixed(2)}">
+    <div class="map-grid" aria-hidden="true"><span class="map-dot" style="left:${x}%;top:${y}%"></span></div>
+    <p class="map-note">Schematic locator &mdash; ${lat.toFixed(2)}&deg;, ${lon.toFixed(2)}&deg; &middot; not to scale</p>
+  </div>`;
 }
 
-const F2C = c => Math.round(c*9/5+32);
-function wxIcon(code){
-  if (code <= 1) return "☀️";
-  if (code <= 3) return "⛅";
-  if (code <= 48) return "🌫️";
-  if (code <= 67) return "🌧️";
-  if (code <= 77) return "🌨️";
-  if (code <= 82) return "🌧️";
-  return "⛈️";
-}
-
-function portCard(port, dateStr, wx, note){
-  const dateLabel = new Date(dateStr + "T00:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric"});
-  let wxHtml;
-  if (wx && wx.type === "forecast") {
-    const dayCells = wx.days.map(dy => {
-      const dl = new Date(dy.date + "T00:00:00").toLocaleDateString("en-US",{weekday:"short",month:"numeric",day:"numeric"});
-      const hl = dy.isTarget ? ' style="border:2px solid var(--gold);background:#fffbe6"' : "";
-      return `<div class="wx-day"${hl}><div class="wx-d">${dl}</div><div class="wx-i">${wxIcon(dy.code)}</div><div class="wx-t">${F2C(dy.hi)}°/${F2C(dy.lo)}°</div><div class="wx-r">💧${dy.rain}% 💨${dy.wind}</div></div>`;
-    }).join("");
-    wxHtml = `<div class="wx-strip">${dayCells}</div><p style="font-size:.85rem;color:#888">Live forecast · port day highlighted</p>`;
-  }
-  else wxHtml = `<p style="color:#666">Forecast unavailable — check back closer to sailing.</p>`;
+function portCard(port, note){
+  const wxHtml = `<p class="wx-note">Live forecasts aren't available in this static edition — check your cruise line's app or a trusted weather source closer to your port day.</p>`;
   const merch = port.merch ? `<a class="wx-merch btn ghost" href="${port.merch}" target="_blank" rel="noopener">Shop the ${port.name} tee</a>` : "";
   const noteHtml = note ? `<p class="wx-date">${note}</p>` : "";
-  const lat = port.lat, lon = port.lon, d = 0.15;
-  const mapHtml = `<div class="map-wrap"><p class="map-loading">Loading map…</p><iframe class="port-map" loading="lazy" title="Map of ${port.name}" src="https://www.openstreetmap.org/export/embed.html?bbox=${lon-d}%2C${lat-d}%2C${lon+d}%2C${lat+d}&layer=mapnik&marker=${lat}%2C${lon}" style="border:0;width:100%;height:280px"></iframe></div>`;
+  const mapHtml = locatorHtml(port);
   // Allashore-style sections
   let sections = "";
   if (port.intro) sections += `<p class="port-intro">${port.intro}</p>`;
-  sections += `<h4>🌤️ Weather — ${dateLabel}</h4>${wxHtml}`;
+  sections += `<h4>🌤️ Weather</h4>${wxHtml}`;
   sections += mapHtml;
   if (port.ashore) sections += `<h4>🚢 Getting ashore</h4><p>${port.ashore}</p>`;
   if (port.around) sections += `<h4>🚕 Getting around</h4><p>${port.around}</p>`;
@@ -188,14 +154,11 @@ function portCard(port, dateStr, wx, note){
   return `<div class="wx-card"><h3>${port.name}</h3><p class="wx-date">${port.country}</p>${noteHtml}${sections}${merch}</div>`;
 }
 
-async function loadPortGuide(portId){
+function loadPortGuide(portId){
   const port = PORT_BY_ID[portId];
   if (!port) return;
-  const dateStr = $("port-date").value;
   $("results").innerHTML = `<p class="loading">Loading ${port.name}…</p>`;
-  let wx = null;
-  try { wx = await fetchWx(port.lat, port.lon, dateStr); } catch(e){ wx = null; }
-  $("results").innerHTML = `<div class="wx-grid">${portCard(port, dateStr, wx)}</div>`;
+  $("results").innerHTML = `<div class="wx-grid">${portCard(port)}</div>`;
 }
 
 $("go-port").onclick = () => loadPortGuide($("port-select").value);

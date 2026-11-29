@@ -1,6 +1,6 @@
 /* Sailing finder — shared by the homepage hero and sailings.html.
    Data: data/ships.json (178 ships, 9 lines), data/sailings.json (staged itineraries).
-   No live API calls: everything runs from staged JSON + Open-Meteo weather. */
+   No live API calls: everything runs from staged JSON. */
 (function(){
 "use strict";
 
@@ -33,6 +33,7 @@ var T = window.SAIL_T || {
   seaDay: "En alta mar",
   wxSoon: "El pronóstico abre ~16 días antes.",
   wxFail: "Clima no disponible por ahora.",
+  wxStatic: "Esta edición estática no ofrece pronósticos en vivo — consulta la app de tu naviera más cerca de la salida.",
   planPort: "Planifica este día de puerto",
   fullFinder: "Abrir el buscador completo de salidas",
   noSailings: "Aún no hay salidas programadas para este barco.",
@@ -108,33 +109,6 @@ function fmtCap(n){
   return n ? n.toLocaleString("en-US") + " " + T.shipCapacity : "";
 }
 
-/* ---- weather (same Open-Meteo pattern as the Port Day Planner) ---- */
-function fetchWx(lat, lon, dateStr){
-  var today = new Date(); today.setHours(0,0,0,0);
-  var target = new Date(dateStr + "T00:00:00");
-  var diff = Math.round((target - today) / 86400000);
-  if (diff < 0 || diff > 16 || lat == null || lon == null) return Promise.resolve(null);
-  var url = "https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon +
-    "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,weathercode" +
-    "&start_date=" + dateStr + "&end_date=" + dateStr + "&temperature_unit=celsius&wind_speed_unit=mph&timezone=auto";
-  return fetch(url).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(j){
-    var d = j.daily;
-    return { hi: Math.round(d.temperature_2m_max[0]), lo: Math.round(d.temperature_2m_min[0]),
-             rain: d.precipitation_probability_max[0], wind: Math.round(d.wind_speed_10m_max[0]), code: d.weathercode[0], type: "forecast" };
-  }).catch(function(){ return "error"; });
-}
-function f2c(c){ return Math.round(c*9/5+32); }
-function wxIcon(code){
-  if (code <= 1) return "☀️"; if (code <= 3) return "⛅"; if (code <= 48) return "🌫️";
-  if (code <= 67) return "🌧️"; if (code <= 77) return "🌨️"; if (code <= 82) return "🌧️";
-  return "⛈️";
-}
-function wxHtml(wx){
-  if (wx === "error") return '<p class="wx-note">' + T.wxFail + "</p>";
-  if (!wx) return '<p class="wx-note">' + T.wxSoon + "</p>";
-  return '<div class="wx-line">' + wxIcon(wx.code) + " " + f2c(wx.hi) + "°F / " + f2c(wx.lo) +
-    "°F · 💧 " + wx.rain + "% · 💨 " + wx.wind + " mph</div>";
-}
 
 var KIND_LABEL = { embark: "embark", call: "portDay", sea: "seaDay", scenic: "scenic", disembark: "disembark" };
 
@@ -158,9 +132,6 @@ function dayRow(day){
   var info = (day.kind === "call" || day.kind === "embark" || day.kind === "disembark") ? findPortInfo(day) : null;
   var place = day.port_name ? "<strong>" + day.port_name + "</strong>" : "";
   if (info) place = '<a href="ports.html?v=4#' + info.id + "|" + day.date + '" class="port-link"><strong>' + day.port_name + "</strong></a>";
-  var wxSlot = (day.kind !== "sea" && day.lat != null)
-    ? '<div class="wx-slot" data-lat="' + day.lat + '" data-lon="' + day.lon + '" data-date="' + day.date + '"><p class="wx-note">…</p></div>'
-    : "";
   var todoHtml = "";
   if (info && info.do && info.do.length) {
     todoHtml = '<div class="port-todo"><span class="todo-label">📌 Qué hacer:</span><ul>' +
@@ -169,7 +140,7 @@ function dayRow(day){
   }
   return '<div class="day-row">' +
     '<div class="day-date">' + fmtDate(day.date) + "<br>" + badge + "</div>" +
-    '<div class="day-body">' + place + wxSlot + todoHtml + "</div></div>";
+    '<div class="day-body">' + place + todoHtml + "</div></div>";
 }
 
 function liveStatus(s){
@@ -218,17 +189,10 @@ function sailingCard(s, idx){
     '</div>' +
     '<div class="itin" id="itin-' + idx + '" style="display:none">' +
       s.itinerary.map(dayRow).join("") +
+      '<p class="wx-note">' + T.wxStatic + '</p>' +
       '<p class="wx-note"><a href="' + T.plannerUrl + '">' + T.planPort + " →</a></p>" +
     "</div></div>";
   return html;
-}
-
-function hydrateWeather(root){
-  var slots = root.querySelectorAll(".wx-slot");
-  slots.forEach(function(slot){
-    fetchWx(parseFloat(slot.dataset.lat), parseFloat(slot.dataset.lon), slot.dataset.date)
-      .then(function(wx){ slot.innerHTML = wxHtml(wx); });
-  });
 }
 
 function bindToggle(root){
@@ -243,7 +207,6 @@ function bindToggle(root){
     var go = b.querySelector(".sail-go");
     if (go) go.textContent = open ? T.viewItin + " →" : T.hideItin + " ↑";
     if (!open) {
-      hydrateWeather(panel);
       // Update URL hash for deep-linking
       history.replaceState(null, "", "#sailing-" + b.dataset.idx);
     }
@@ -262,6 +225,6 @@ window.SailFinder = {
   LINE_NAMES: LINE_NAMES, loadData: loadData, lineOptions: lineOptions,
   shipOptions: shipOptions, findShip: findShip, sailingsFor: sailingsFor,
   sailingCard: sailingCard, fmtCap: fmtCap, fmtDate: fmtDate,
-  hydrateWeather: hydrateWeather, bindToggle: bindToggle, getT: function(){ return T; }
+  bindToggle: bindToggle, getT: function(){ return T; }
 };
 })();
