@@ -1,4 +1,1 @@
-# The Casino Cruiser ads.txt
-# Google AdSense: after your account is approved, replace the publisher ID
-# below with your own (pub-XXXXXXXXXXXXXXXX) and uncomment the line.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-2871648321226549, DIRECT, f08c47fec0942fa0
