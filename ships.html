@@ -14,7 +14,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cruise Loyalty &amp; Ship Comp Directory — The Casino Cruiser</title>
-<meta name="description" content="Verified casino loyalty terms for Royal Caribbean Club Royale, Celebrity Blue Chip, NCL Casinos at Sea, Carnival Players Club and Princess Players Advantage — plus a ship-by-ship comp directory with unknowns marked Unavailable.">
+<meta name="description" content="Verified casino loyalty terms for Royal Caribbean Club Royale, Celebrity Blue Chip, NCL Casinos at Sea, Carnival Players Club and Princess Players Advantage — plus ship roster context for those five lines, with unknowns marked Unavailable.">
 <link rel="canonical" href="https://cruise.iamthecasino.com/ships.html">
 <link rel="stylesheet" href="styles.css?v=4">
 <style>
@@ -40,6 +40,11 @@
   .comp-ev{margin-top:12px;padding:10px 12px;border:1px solid rgba(143,208,255,.25);border-radius:8px;background:rgba(143,208,255,.05)}
   .comp-ev a{font-weight:600}
   .comp-ev small{display:block;color:#9fb0c9;margin-top:6px;line-height:1.5}
+  .source-meta{color:#9fb0c9;font-size:.82rem;line-height:1.5}
+  .source-meta .source-ledger{color:#c9d2e2}
+  .tier-comp-ev{min-width:190px}
+  .tier-comp-ev a{font-weight:600}
+  .tier-comp-ev small{display:block;color:#9fb0c9;margin-top:4px;line-height:1.45;font-size:.76rem}
   .ship-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
   .ship-controls label{font-size:.82rem;color:#9fb0c9}
   .ship-controls select,.ship-controls input{background:#111827;color:#e7edf7;border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 10px;font-size:.9rem}
@@ -91,9 +96,10 @@
 
   <div class="directory-intro">
     <p>This directory covers five programs: Royal Caribbean Club Royale, Celebrity Blue Chip Club, NCL Casinos at Sea, Carnival Players Club and Princess Players Advantage. It is deliberately narrow. If an operator does not publish a tier cutoff, a coin-in conversion or a table rule, the entry says <strong>Unavailable</strong> rather than filling the gap with a guess.</p>
+    <p class="hub-directory-link">Looking for the broader casino directory? <a href="https://iamthecasino.com/directory/">Browse the I Am The Casino directory</a>. This page stays focused on cruise loyalty programs and does not duplicate that casino list.</p>
     <div class="callout"><strong>How to read the labels.</strong> “Verified” means the operator page states the term. “Verified — partial” means some terms are published and some are not. Ship-specific entries are only included when the operator attributes them to a ship; those are marked <strong>Reported — Verify Onboard</strong>. No ship-specific table rules are listed unless the operator published them.</div>
     <div class="legend">
-      <span>Official source URL</span>
+      <span>Official source in ledger</span>
       <span>Checked date</span>
       <span>Scope / period</span>
       <span>Unavailable = not published</span>
@@ -103,7 +109,7 @@
 
   <section id="programs">
     <h2>The five programs</h2>
-    <p>Each card shows the operator’s published tiers, the published earning basis, the exact unknowns, and a Comp-EV bridge link. The bridge only receives <code>compCoinIn</code> and <code>compHouseEdge</code> when a verified tier threshold can be converted to coin-in on the same measurement basis; the house-edge value is always an explicitly labeled game/paytable assumption, never a program-published edge.</p>
+    <p>Each card shows the operator’s published tiers, the published earning basis, the exact unknowns, and both line-level and per-tier Comp-EV controls. A tier only receives pre-filled parameters when its threshold, conversion rate, currency and period all match verified data on the same annual basis. The house-edge value is always an explicitly labeled, optional illustrative paytable assumption, never a program-published edge.</p>
     <div id="program-cards" class="program-grid" aria-live="polite"></div>
   </section>
 
@@ -114,14 +120,14 @@
       <li><code>compCoinIn</code> — coin-in in <strong>US dollars</strong> (USD), not points, credits or trips.</li>
       <li><code>compHouseEdge</code> — house edge in <strong>percentage points</strong> (for example, <code>8.0</code> means 8.00%), not a dollar amount.</li>
     </ul>
-    <p>The full contract is <code>?compCoinIn=...&amp;compHouseEdge=...#comp-ev-bridge</code>. The bridge opens on the hub; this directory does not host or duplicate the calculator.</p>
+    <p>The full contract is <code>?compCoinIn=...&amp;compHouseEdge=...#comp-ev-bridge</code>. The bridge opens on the hub; this directory does not host or duplicate the calculator. Each published tier also has its own <strong>Calculate Comp-EV</strong> control, so you can open the bridge at that tier’s annual threshold without retyping the figure.</p>
     <div class="callout"><strong>Annual, not per trip.</strong> The prefilled <code>compCoinIn</code> is the annual tier threshold converted to coin-in — for example, Royal Caribbean Prime: 2,500 Tier Credits × $5 coin-in per Tier Credit = $12,500 annual coin-in. It is not a per-cruise or per-trip requirement. A single sailing’s play is only a share of that annual figure, not a pass/fail trip target.</div>
-    <p><strong>Assumptions are explicit.</strong> The house-edge value is always an illustrative slots/paytable assumption used by the hub calculator, never a rate published by the cruise line. The edge and the annual-basis sentence appear next to each prefilled link. Where official sources conflict or no conversion is published (Celebrity, Carnival, Princess), the link opens in manual-input mode with no query parameters, and the card says so.</p>
+    <p><strong>Assumptions are explicit.</strong> The house-edge value is always an optional illustrative slots/paytable assumption used by the hub calculator, never a rate published by the cruise line. The basis carried here is an illustrative 92% RTP slot paytable (8.00% house edge); actual ship paytables vary by machine and sailing, so change or omit the edge in the hub calculator if your paytable differs. The edge and the annual-basis sentence appear next to each prefilled link. Where official sources conflict or no conversion is published (Celebrity, Carnival, Princess), the link opens in manual-input mode with no query parameters, and the card says why.</p>
   </section>
 
   <section id="ship-directory">
     <h2>Ship directory</h2>
-    <p>Ship names come from the site’s existing <code>data/ships.json</code> roster. A ship is only marked as having a program-specific comp term when the operator’s page attributes that term to the ship. Everything else is program-level context, not a ship-specific rule.</p>
+    <p>Ship names come from the site’s existing <code>data/ships.json</code> roster. The roster is context for the five cruise lines covered here; it is <strong>not a venue listing</strong> and does not imply that every ship has a casino or a comp program. A ship is only marked as having a program-specific comp term when the operator’s page attributes that term to the ship. Everything else is program-level context, not a ship-specific rule.</p>
     <div class="ship-controls">
       <label for="ship-line">Filter by line</label>
       <select id="ship-line"><option value="">All five lines</option></select>
@@ -149,7 +155,7 @@
   <section id="method">
     <h2>Method and limits</h2>
     <p>I checked the operator pages and PDFs on 29 November 2026. The directory is static and client-side: it fetches the local <code>data/ships.json</code> file and renders in the browser. It does not call an operator API, does not log in, and does not submit a form. Program terms change; the “Checked” date on each card is the date of the last manual review, not a guarantee that the operator has not changed the page since.</p>
-    <p>Where official sources conflict — Celebrity’s current page and its 2022 tier-chart PDF use different slot and video-poker earning rates — the conflict is shown rather than resolved by assumption. Where a program publishes no tier threshold or no coin-in conversion, the Comp-EV link opens the hub calculator in manual-input mode with no query parameters.</p>
+    <p>Where official sources conflict — Celebrity’s current page and its 2019 tier-chart PDF use different slot and video-poker earning rates — the conflict is shown rather than resolved by assumption. Where a program publishes no tier threshold or no coin-in conversion, the Comp-EV link opens the hub calculator in manual-input mode with no query parameters. <a href="mailto:contact@iamthecasino.com?subject=Cruise%20directory%20correction">Report a correction</a> if an operator page has changed.</p>
   </section>
 
   <p><a class="btn" href="booking.html">Have a casino offer? Get the whole trip priced</a></p>
@@ -186,9 +192,15 @@
   function append(parent, child){ parent.appendChild(child); return child; }
   function clear(node){ while(node.firstChild) node.removeChild(node.firstChild); }
 
-  function sourceLink(url, label){
-    var a = el("a", {href:url, target:"_blank", rel:"noopener"}, label || url);
-    return a;
+  function hostOf(url){
+    try { return new URL(url).hostname.replace(/^www\./, ""); }
+    catch (e) { return "operator page"; }
+  }
+
+  function sourceMeta(url, label){
+    var span = el("span", {className:"source-ledger"}, label || "source URL retained in data/ships.json");
+    if (url) span.setAttribute("data-source-url", url);
+    return span;
   }
 
   function renderPrograms(programs){
@@ -202,12 +214,14 @@
       card.appendChild(h3);
       card.appendChild(el("p", {className:"line"}, p.line_name + " · " + p.period));
 
-      var src = el("p");
-      src.appendChild(document.createTextNode("Official source: "));
-      src.appendChild(sourceLink(p.official_url, p.official_url));
+      // Verification URLs stay non-clickable metadata; the source ledger in
+      // data/ships.json keeps the full evidence without creating unpaid anchors.
+      var src = el("p", {className:"source-meta"});
+      src.appendChild(document.createTextNode("Official source: " + hostOf(p.official_url) + " · "));
+      src.appendChild(sourceMeta(p.official_url));
       if (p.secondary_url){
-        src.appendChild(document.createTextNode(" · "));
-        src.appendChild(sourceLink(p.secondary_url, "supporting reference"));
+        src.appendChild(document.createTextNode(" · supporting reference: "));
+        src.appendChild(sourceMeta(p.secondary_url, "supporting URL retained in data/ships.json"));
       }
       src.appendChild(document.createTextNode(" · Checked " + p.checked));
       card.appendChild(src);
@@ -218,7 +232,7 @@
         var table = el("table", {className:"data-table"});
         var thead = el("thead");
         var hr = el("tr");
-        ["Tier","Threshold","Published range"].forEach(function(t){ hr.appendChild(el("th", null, t)); });
+        ["Tier","Threshold","Published range","Comp-EV"].forEach(function(t){ hr.appendChild(el("th", null, t)); });
         thead.appendChild(hr); table.appendChild(thead);
         var tbody = el("tbody");
         p.tiers.forEach(function(t){
@@ -226,6 +240,22 @@
           tr.appendChild(el("td", null, t.name));
           tr.appendChild(el("td", null, String(t.threshold_points)));
           tr.appendChild(el("td", null, t.range || ""));
+          var td = el("td", {className:"tier-comp-ev"});
+          var tev = t.comp_ev;
+          if (tev){
+            var label = tev.mode === "calculated"
+              ? "Calculate Comp-EV for " + t.name + " →"
+              : "Calculate manually — " + t.name;
+            td.appendChild(el("a", {href:tev.url, target:"_blank", rel:"noopener"}, label));
+            if (tev.mode === "calculated"){
+              td.appendChild(el("small", null, "Annual basis: " + tev.annual_basis + " Optional illustrative edge: " + tev.edge_basis));
+            } else {
+              td.appendChild(el("small", null, "Manual: " + (tev.manual_reason || "No verified conversion; use manual input.")));
+            }
+          } else {
+            td.appendChild(el("span", {className:"none"}, "Manual input only"));
+          }
+          tr.appendChild(td);
           tbody.appendChild(tr);
         });
         table.appendChild(tbody); card.appendChild(table);
@@ -258,10 +288,10 @@
       var ev = p.comp_ev;
       var box = el("div", {className:"comp-ev"});
       var link = el("a", {href:ev.url, target:"_blank", rel:"noopener"},
-        ev.compCoinIn ? "Open the Comp-EV bridge with this verified threshold →" : "Open the Comp-EV bridge in manual-input mode →");
+        ev.compCoinIn ? "Open the line-level Comp-EV bridge with this verified threshold →" : "Open the line-level Comp-EV bridge in manual-input mode →");
       box.appendChild(link);
       if (ev.compCoinIn){
-        box.appendChild(el("small", null, "Annual basis: " + ev.annual_basis + " House edge: " + ev.edge_label));
+        box.appendChild(el("small", null, "Line-level control. Annual basis: " + ev.annual_basis + " Optional illustrative edge: " + ev.edge_basis));
       } else {
         box.appendChild(el("small", null, ev.manual_note || "No verified coin-in conversion; use manual input."));
       }

@@ -168,6 +168,7 @@ class DataTests(unittest.TestCase):
                 self.assertEqual(ev["url"], HUB + BRIDGE)
                 self.assertNotIn("compCoinIn=", ev["url"])
                 self.assertNotIn("compHouseEdge=", ev["url"])
+                self.assertIn("annual", ev["manual_note"].lower())
 
     def test_ship_entries_are_attributed_or_absent(self):
         for p in self.data["_programs"]:
@@ -179,6 +180,61 @@ class DataTests(unittest.TestCase):
                 # A ship-specific entry may not smuggle in a new rate or tier.
                 self.assertNotIn("house_edge", s)
                 self.assertNotIn("threshold_points", s)
+
+    def test_tier_comp_ev_contract(self):
+        """Every published tier gets its own Calculate Comp-EV control.
+
+        A tier may carry query parameters only when its threshold, conversion
+        rate, currency and period are all verified on the same annual basis.
+        Otherwise the control opens manual-input mode and states why.
+        """
+        for p in self.data["_programs"]:
+            for t in p.get("tiers", []):
+                with self.subTest(program=p["program_name"], tier=t["name"]):
+                    ev = t.get("comp_ev")
+                    self.assertIsNotNone(ev, "tier needs a comp_ev block")
+                    self.assertIn(ev["mode"], {"calculated", "manual"})
+                    if ev["mode"] == "calculated":
+                        self.assertEqual(ev["currency"], "USD")
+                        self.assertEqual(ev["basis"], "annual")
+                        self.assertTrue(ev["currency_basis"].strip())
+                        self.assertIn("compCoinIn=", ev["url"])
+                        self.assertIn("compHouseEdge=", ev["url"])
+                        self.assertIn(BRIDGE, ev["url"])
+                        self.assertAlmostEqual(
+                            ev["compCoinIn"],
+                            t["threshold_points"] * ev["dollars_per_point"],
+                            places=2,
+                        )
+                        self.assertIn("illustrative", ev["edge_label"].lower())
+                        self.assertIn("not a program", ev["edge_label"].lower())
+                        self.assertTrue(ev["edge_basis"].strip())
+                        self.assertIn("annual", ev["annual_basis"].lower())
+                        self.assertIn("not a per-trip", ev["annual_basis"].lower())
+                    else:
+                        self.assertEqual(ev["url"], HUB + BRIDGE)
+                        self.assertNotIn("compCoinIn=", ev["url"])
+                        self.assertNotIn("compHouseEdge=", ev["url"])
+                        self.assertTrue(ev["manual_reason"].strip())
+
+    def test_zero_or_free_tier_is_manual(self):
+        for p in self.data["_programs"]:
+            for t in p.get("tiers", []):
+                if t["threshold_points"] <= 0:
+                    ev = t["comp_ev"]
+                    self.assertEqual(ev["mode"], "manual")
+                    self.assertIn("no expected gambling", ev["manual_reason"].lower())
+
+    def test_calculated_tiers_match_verified_line_data(self):
+        for p in self.data["_programs"]:
+            line_ev = p.get("comp_ev") or {}
+            line_calculated = line_ev.get("compCoinIn") is not None
+            for t in p.get("tiers", []):
+                self.assertEqual(
+                    t["comp_ev"]["mode"] == "calculated",
+                    line_calculated,
+                    f"{p['program_name']} tier {t['name']} must follow the line-level verified/manual state",
+                )
 
 
 class HtmlTests(unittest.TestCase):
@@ -235,6 +291,54 @@ class HtmlTests(unittest.TestCase):
         self.assertIn("comp-ev-bridge", self.raw)
         self.assertIn("compCoinIn", self.raw)
         self.assertIn("compHouseEdge", self.raw)
+
+    def test_hub_directory_internal_link(self):
+        # Obvious internal link to the hub directory, without duplicating its
+        # casino list on this cruise page.
+        self.assertIn('href="https://iamthecasino.com/directory/"', self.raw)
+        self.assertIn("does not duplicate", self.text.lower())
+
+    def test_roster_is_context_not_venue_listing(self):
+        self.assertIn("not a venue listing", self.text.lower())
+        self.assertIn("context", self.text.lower())
+
+    def test_no_clickable_operator_anchors(self):
+        for tag, attrs in self.attrs:
+            if tag != "a":
+                continue
+            href = attrs.get("href", "")
+            for domain in OFFICIAL_DOMAINS.values():
+                self.assertNotIn(
+                    domain,
+                    href,
+                    f"operator verification URL must stay non-clickable: {href}",
+                )
+
+    def test_no_new_unpaid_external_anchors(self):
+        allowed_hosts = {
+            "iamthecasino.com",
+            "iamthecasinocombethehouse.substack.com",
+        }
+        for tag, attrs in self.attrs:
+            if tag != "a":
+                continue
+            href = attrs.get("href", "")
+            if not href.startswith("http"):
+                continue
+            host = href.split("://", 1)[1].split("/", 1)[0].split(":", 1)[0]
+            self.assertIn(
+                host,
+                allowed_hosts,
+                f"unpaid external anchor is not allowed: {href}",
+            )
+
+    def test_stale_2022_copy_fixed(self):
+        self.assertNotIn("2022 tier-chart", self.text)
+        self.assertIn("2019", self.text)
+
+    def test_report_correction_mailto(self):
+        self.assertIn("Report a correction", self.text)
+        self.assertIn("mailto:contact@iamthecasino.com?subject=Cruise%20directory%20correction", self.raw)
 
     def test_sitemap_has_ships(self):
         with open(SITEMAP, encoding="utf-8") as fh:
