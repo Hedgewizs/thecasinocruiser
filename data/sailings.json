@@ -6144,185 +6144,6 @@
   {
    "sailing_id": null,
    "ship_name": "Crown Princess",
-   "departure_date": "2026-12-03",
-   "nights": 16,
-   "embark_port": "Los Angeles",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "los-angeles",
-     "port_name": "Los Angeles",
-     "lat": 33.74364,
-     "lon": -118.26079,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "puerto-vallarta",
-     "port_name": "Puerto Vallarta",
-     "lat": 20.60841,
-     "lon": -105.23524,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": "huatulco",
-     "port_name": "Huatulco",
-     "lat": 15.75,
-     "lon": -96.13,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "puerto-chiapas",
-     "port_name": "Puerto Chiapas",
-     "lat": 14.70798,
-     "lon": -92.39895,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "puntarenas",
-     "port_name": "Puntarenas",
-     "lat": 9.97652,
-     "lon": -84.84211,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 10,
-     "date": "2026-12-13",
-     "port_id": "fuerte-amador",
-     "port_name": "Fuerte Amador",
-     "lat": 9.09833,
-     "lon": -79.89319,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 11,
-     "date": "2026-12-14",
-     "port_id": "panama-canal",
-     "port_name": "Panama Canal",
-     "lat": 9.08,
-     "lon": -79.68,
-     "kind": "scenic",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 12,
-     "date": "2026-12-15",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 13,
-     "date": "2026-12-16",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 14,
-     "date": "2026-12-17",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 15,
-     "date": "2026-12-18",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 16,
-     "date": "2026-12-19",
-     "port_id": "fort-lauderdale",
-     "port_name": "Fort Lauderdale",
-     "lat": 26.09,
-     "lon": -80.11,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Crown Princess",
    "departure_date": "2026-12-19",
    "nights": 8,
    "embark_port": "Fort Lauderdale",
@@ -13032,165 +12853,6 @@
      "port_name": "Los Angeles",
      "lat": 33.74364,
      "lon": -118.26079,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Enchanted Princess",
-   "departure_date": "2026-12-03",
-   "nights": 14,
-   "embark_port": "Fort Lauderdale",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "fort-lauderdale",
-     "port_name": "Fort Lauderdale",
-     "lat": 26.09,
-     "lon": -80.11,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "philipsburg",
-     "port_name": "Philipsburg",
-     "lat": 18.01411,
-     "lon": -63.04425,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "basseterre",
-     "port_name": "Basseterre",
-     "lat": 17.29652,
-     "lon": -62.72389,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": "fort-de-france",
-     "port_name": "Fort-de-France",
-     "lat": 14.60623,
-     "lon": -61.06268,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "roseau",
-     "port_name": "Roseau",
-     "lat": 15.3,
-     "lon": -61.39,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "castries",
-     "port_name": "Castries",
-     "lat": 14.01177,
-     "lon": -60.98963,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "port-of-spain-trinidad",
-     "port_name": "Port of Spain (Trinidad)",
-     "lat": 10.66103,
-     "lon": -61.51603,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 10,
-     "date": "2026-12-13",
-     "port_id": "oranjestad",
-     "port_name": "Oranjestad",
-     "lat": 12.52367,
-     "lon": -70.03487,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 11,
-     "date": "2026-12-14",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 12,
-     "date": "2026-12-15",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 13,
-     "date": "2026-12-16",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 14,
-     "date": "2026-12-17",
-     "port_id": "fort-lauderdale",
-     "port_name": "Fort Lauderdale",
-     "lat": 26.09,
-     "lon": -80.11,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -41376,65 +41038,6 @@
   {
    "sailing_id": null,
    "ship_name": "Carnival Elation",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Jacksonville",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "jacksonville",
-     "port_name": "Jacksonville, Florida",
-     "lat": 30.4069,
-     "lon": -81.57842,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "celebration-key",
-     "port_name": "Celebration Key",
-     "lat": 26.6,
-     "lon": -78.7,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "nassau",
-     "port_name": "Nassau",
-     "lat": 25.07895,
-     "lon": -77.341,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "jacksonville",
-     "port_name": "Jacksonville, Florida",
-     "lat": 30.4069,
-     "lon": -81.57842,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Carnival Elation",
    "departure_date": "2026-12-07",
    "nights": 5,
    "embark_port": "Jacksonville",
@@ -54479,65 +54082,6 @@
   {
    "sailing_id": null,
    "ship_name": "Carnival Miracle",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Galveston",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "galveston",
-     "port_name": "Galveston",
-     "lat": 29.30693,
-     "lon": -94.79952,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "cozumel",
-     "port_name": "Cozumel",
-     "lat": 20.47897,
-     "lon": -86.9735,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "galveston",
-     "port_name": "Galveston",
-     "lat": 29.30693,
-     "lon": -94.79952,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Carnival Miracle",
    "departure_date": "2026-12-07",
    "nights": 10,
    "embark_port": "Galveston",
@@ -56843,65 +56387,6 @@
      "port_name": "Los Angeles",
      "lat": 33.74364,
      "lon": -118.26079,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Carnival Paradise",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Tampa",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "tampa",
-     "port_name": "Tampa",
-     "lat": 27.95007,
-     "lon": -82.44523,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "cozumel",
-     "port_name": "Cozumel",
-     "lat": 20.47897,
-     "lon": -86.9735,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "tampa",
-     "port_name": "Tampa",
-     "lat": 27.95007,
-     "lon": -82.44523,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -62412,65 +61897,6 @@
   {
    "sailing_id": null,
    "ship_name": "Carnival Sunrise",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Miami",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "relaxaway-half-moon-cay",
-     "port_name": "RelaxAway Half Moon Cay",
-     "lat": null,
-     "lon": null,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "celebration-key",
-     "port_name": "Celebration Key",
-     "lat": 26.6,
-     "lon": -78.7,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Carnival Sunrise",
    "departure_date": "2026-12-07",
    "nights": 5,
    "embark_port": "Miami",
@@ -64605,65 +64031,6 @@
      "port_name": "Norfolk",
      "lat": 36.84509,
      "lon": -76.29264,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Carnival Valor",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "New Orleans",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "new-orleans",
-     "port_name": "New Orleans",
-     "lat": 29.93735,
-     "lon": -90.06154,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "cozumel",
-     "port_name": "Cozumel",
-     "lat": 20.47897,
-     "lon": -86.9735,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "new-orleans",
-     "port_name": "New Orleans",
-     "lat": 29.93735,
-     "lon": -90.06154,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -76249,115 +75616,6 @@
   {
    "sailing_id": null,
    "ship_name": "Freedom of the Seas",
-   "departure_date": "2026-12-03",
-   "nights": 9,
-   "embark_port": "Miami",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "oranjestad",
-     "port_name": "Oranjestad",
-     "lat": 12.52367,
-     "lon": -70.03487,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "cabo-rojo",
-     "port_name": "Cabo Rojo",
-     "lat": 17.90523,
-     "lon": -71.67258,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "nassau",
-     "port_name": "Nassau",
-     "lat": 25.07895,
-     "lon": -77.341,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Freedom of the Seas",
    "departure_date": "2026-12-12",
    "nights": 5,
    "embark_port": "Miami",
@@ -85307,65 +84565,6 @@
   {
    "sailing_id": null,
    "ship_name": "Liberty of the Seas",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Galveston",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "galveston",
-     "port_name": "Galveston",
-     "lat": 29.30693,
-     "lon": -94.79952,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "cozumel",
-     "port_name": "Cozumel",
-     "lat": 20.47897,
-     "lon": -86.9735,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "galveston",
-     "port_name": "Galveston",
-     "lat": 29.30693,
-     "lon": -94.79952,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Liberty of the Seas",
    "departure_date": "2026-12-07",
    "nights": 5,
    "embark_port": "Galveston",
@@ -87766,65 +86965,6 @@
      "port_name": "New Orleans",
      "lat": 29.93735,
      "lon": -90.06154,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Navigator of the Seas",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Singapore",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "singapore",
-     "port_name": "Singapore",
-     "lat": 1.30834,
-     "lon": 103.85193,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "penang",
-     "port_name": "Penang",
-     "lat": 5.42382,
-     "lon": 100.32762,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "phuket",
-     "port_name": "Phuket",
-     "lat": 7.89044,
-     "lon": 98.3898,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "singapore",
-     "port_name": "Singapore",
-     "lat": 1.30834,
-     "lon": 103.85193,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -96333,55 +95473,6 @@
      "port_name": "San Juan",
      "lat": 18.47,
      "lon": -66.11,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Serenade of the Seas",
-   "departure_date": "2026-12-03",
-   "nights": 3,
-   "embark_port": "San Diego",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "san-diego",
-     "port_name": "San Diego",
-     "lat": 32.71,
-     "lon": -117.17,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "ensenada",
-     "port_name": "Ensenada",
-     "lat": 31.86427,
-     "lon": -116.6145,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "san-diego",
-     "port_name": "San Diego",
-     "lat": 32.71,
-     "lon": -117.17,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -110254,115 +109345,6 @@
      "port_name": "San Juan",
      "lat": 18.47,
      "lon": -66.11,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Celebrity Eclipse",
-   "departure_date": "2026-12-03",
-   "nights": 9,
-   "embark_port": "Fort Lauderdale",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "fort-lauderdale",
-     "port_name": "Fort Lauderdale",
-     "lat": 26.09,
-     "lon": -80.11,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "basseterre",
-     "port_name": "Basseterre",
-     "lat": 17.29652,
-     "lon": -62.72389,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "castries",
-     "port_name": "Castries",
-     "lat": 14.01177,
-     "lon": -60.98963,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": "roseau",
-     "port_name": "Roseau",
-     "lat": 15.3,
-     "lon": -61.39,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "st-johns",
-     "port_name": "St. John's",
-     "lat": 17.11632,
-     "lon": -61.84158,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": "fort-lauderdale",
-     "port_name": "Fort Lauderdale",
-     "lat": 26.09,
-     "lon": -80.11,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -154284,65 +153266,6 @@
   {
    "sailing_id": null,
    "ship_name": "Scarlet Lady",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Miami",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "key-west",
-     "port_name": "Key West",
-     "lat": 24.55536,
-     "lon": -81.7879,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "bimini",
-     "port_name": "Bimini",
-     "lat": 25.74901,
-     "lon": -79.28118,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Scarlet Lady",
    "departure_date": "2026-12-07",
    "nights": 5,
    "embark_port": "Miami",
@@ -173996,55 +172919,6 @@
   {
    "sailing_id": null,
    "ship_name": "MSC Musica",
-   "departure_date": "2026-12-03",
-   "nights": 3,
-   "embark_port": "Santos",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "santos",
-     "port_name": "Santos",
-     "lat": -23.96128,
-     "lon": -46.32806,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "buzios",
-     "port_name": "B\u00fazios",
-     "lat": -22.77329,
-     "lon": -41.91275,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "santos",
-     "port_name": "Santos",
-     "lat": -23.96128,
-     "lon": -46.32806,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Musica",
    "departure_date": "2026-12-06",
    "nights": 4,
    "embark_port": "Santos",
@@ -176201,165 +175075,6 @@
      "port_name": "Paranagu\u00e1",
      "lat": -25.58724,
      "lon": -48.56796,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Opera",
-   "departure_date": "2026-12-03",
-   "nights": 14,
-   "embark_port": "Bridgetown",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "bridgetown",
-     "port_name": "Bridgetown",
-     "lat": 13.112,
-     "lon": -59.61269,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "fort-de-france",
-     "port_name": "Fort-de-France",
-     "lat": 14.60623,
-     "lon": -61.06268,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "pointe-a-pitre",
-     "port_name": "Pointe-\u00e0-Pitre",
-     "lat": 16.2457,
-     "lon": -61.5421,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "tortola",
-     "port_name": "Road Town, Tortola",
-     "lat": 18.42878,
-     "lon": -64.61324,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "la-romana",
-     "port_name": "La Romana",
-     "lat": 18.42558,
-     "lon": -68.96918,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "virgin-gorda",
-     "port_name": "Virgin Gorda",
-     "lat": 18.48563,
-     "lon": -64.40032,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "philipsburg",
-     "port_name": "Philipsburg",
-     "lat": 18.01411,
-     "lon": -63.04425,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "basseterre",
-     "port_name": "Basseterre",
-     "lat": 17.29652,
-     "lon": -62.72389,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": "tortola",
-     "port_name": "Road Town, Tortola",
-     "lat": 18.42878,
-     "lon": -64.61324,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 10,
-     "date": "2026-12-13",
-     "port_id": "catalina-island",
-     "port_name": "Catalina Island, California",
-     "lat": 33.32412,
-     "lon": -118.34154,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 11,
-     "date": "2026-12-14",
-     "port_id": "la-romana",
-     "port_name": "La Romana",
-     "lat": 18.42558,
-     "lon": -68.96918,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 12,
-     "date": "2026-12-15",
-     "port_id": "catalina-island",
-     "port_name": "Catalina Island, California",
-     "lat": 33.32412,
-     "lon": -118.34154,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 13,
-     "date": "2026-12-16",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 14,
-     "date": "2026-12-17",
-     "port_id": "bridgetown",
-     "port_name": "Bridgetown",
-     "lat": 13.112,
-     "lon": -59.61269,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -180778,344 +179493,6 @@
   {
    "sailing_id": null,
    "ship_name": "MSC Poesia",
-   "departure_date": "2026-12-03",
-   "nights": 10,
-   "embark_port": "Miami",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "oranjestad",
-     "port_name": "Oranjestad",
-     "lat": 12.52367,
-     "lon": -70.03487,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "cabo-rojo",
-     "port_name": "Cabo Rojo",
-     "lat": 17.90523,
-     "lon": -71.67258,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "ocho-rios",
-     "port_name": "Ocho Rios",
-     "lat": 18.41232,
-     "lon": -77.09725,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "george-town",
-     "port_name": "George Town",
-     "lat": 19.29657,
-     "lon": -81.38175,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 10,
-     "date": "2026-12-13",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Poesia",
-   "departure_date": "2026-12-03",
-   "nights": 20,
-   "embark_port": "Miami",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "oranjestad",
-     "port_name": "Oranjestad",
-     "lat": 12.52367,
-     "lon": -70.03487,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "cabo-rojo",
-     "port_name": "Cabo Rojo",
-     "lat": 17.90523,
-     "lon": -71.67258,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "ocho-rios",
-     "port_name": "Ocho Rios",
-     "lat": 18.41232,
-     "lon": -77.09725,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "george-town",
-     "port_name": "George Town",
-     "lat": 19.29657,
-     "lon": -81.38175,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 9,
-     "date": "2026-12-12",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 10,
-     "date": "2026-12-13",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 11,
-     "date": "2026-12-14",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 12,
-     "date": "2026-12-15",
-     "port_id": "george-town",
-     "port_name": "George Town",
-     "lat": 19.29657,
-     "lon": -81.38175,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 13,
-     "date": "2026-12-16",
-     "port_id": "ocho-rios",
-     "port_name": "Ocho Rios",
-     "lat": 18.41232,
-     "lon": -77.09725,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 14,
-     "date": "2026-12-17",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 15,
-     "date": "2026-12-18",
-     "port_id": "willemstad",
-     "port_name": "Willemstad",
-     "lat": 12.10363,
-     "lon": -68.9327,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 16,
-     "date": "2026-12-19",
-     "port_id": "kralendijk",
-     "port_name": "Kralendijk",
-     "lat": 12.14998,
-     "lon": -68.27618,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 17,
-     "date": "2026-12-20",
-     "port_id": "oranjestad",
-     "port_name": "Oranjestad",
-     "lat": 12.52367,
-     "lon": -70.03487,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 18,
-     "date": "2026-12-21",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 19,
-     "date": "2026-12-22",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 20,
-     "date": "2026-12-23",
-     "port_id": "miami",
-     "port_name": "Miami",
-     "lat": 25.77188,
-     "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Poesia",
    "departure_date": "2026-12-13",
    "nights": 10,
    "embark_port": "Miami",
@@ -183475,95 +181852,6 @@
      "port_name": "Miami",
      "lat": 25.77188,
      "lon": -80.15908,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Preziosa",
-   "departure_date": "2026-12-03",
-   "nights": 7,
-   "embark_port": "Le Havre-Paris",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "le-havre-paris",
-     "port_name": "Le Havre (Paris)",
-     "lat": 49.49359,
-     "lon": 0.10097,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "southampton",
-     "port_name": "Southampton",
-     "lat": 50.89656,
-     "lon": -1.39909,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "hamburg",
-     "port_name": "Hamburg",
-     "lat": 53.55562,
-     "lon": 9.98745,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": "rotterdam",
-     "port_name": "Rotterdam",
-     "lat": 51.91438,
-     "lon": 4.48716,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "cherbourg",
-     "port_name": "Cherbourg",
-     "lat": 49.66762,
-     "lon": -1.68434,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "le-havre-paris",
-     "port_name": "Le Havre (Paris)",
-     "lat": 49.49359,
-     "lon": 0.10097,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -186946,55 +185234,6 @@
      "port_name": "Galveston",
      "lat": 29.30693,
      "lon": -94.79952,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Seashore",
-   "departure_date": "2026-12-03",
-   "nights": 3,
-   "embark_port": "Port Canaveral",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "port-canaveral",
-     "port_name": "Port Canaveral",
-     "lat": 28.405,
-     "lon": -80.61497,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "nassau",
-     "port_name": "Nassau",
-     "lat": 25.07895,
-     "lon": -77.341,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "msc-ocean-cay",
-     "port_name": "MSC Ocean Cay",
-     "lat": null,
-     "lon": null,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "port-canaveral",
-     "port_name": "Port Canaveral",
-     "lat": 28.405,
-     "lon": -80.61497,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -193262,154 +191501,6 @@
      "port_name": "Civitavecchia (Rome)",
      "lat": 42.09,
      "lon": 11.79,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Splendida",
-   "departure_date": "2026-12-03",
-   "nights": 3,
-   "embark_port": "Buenos Aires",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "buenos-aires-argentina",
-     "port_name": "Buenos Aires, Argentina",
-     "lat": -34.6,
-     "lon": -58.38,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "at-sea",
-     "port_name": "At Sea",
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "at-sea",
-     "port_name": "At Sea",
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "rio-de-janeiro",
-     "port_name": "Rio de Janeiro",
-     "lat": -22.91216,
-     "lon": -43.17501,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "MSC Splendida",
-   "departure_date": "2026-12-03",
-   "nights": 8,
-   "embark_port": "Buenos Aires",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "buenos-aires-argentina",
-     "port_name": "Buenos Aires, Argentina",
-     "lat": -34.6,
-     "lon": -58.38,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": "at-sea",
-     "port_name": "At Sea",
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": "at-sea",
-     "port_name": "At Sea",
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": "rio-de-janeiro",
-     "port_name": "Rio de Janeiro",
-     "lat": -22.91216,
-     "lon": -43.17501,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "ilhabela",
-     "port_name": "Ilhabela",
-     "lat": -23.82686,
-     "lon": -45.36811,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 5,
-     "date": "2026-12-08",
-     "port_id": "balneario-camboriu",
-     "port_name": "Balne\u00e1rio Cambori\u00fa",
-     "lat": -26.99528,
-     "lon": -48.63556,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 6,
-     "date": "2026-12-09",
-     "port_id": "at-sea",
-     "port_name": "At Sea",
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 7,
-     "date": "2026-12-10",
-     "port_id": "punta-del-este",
-     "port_name": "Punta del Este",
-     "lat": -34.93453,
-     "lon": -54.93383,
-     "kind": "call",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 8,
-     "date": "2026-12-11",
-     "port_id": "buenos-aires-argentina",
-     "port_name": "Buenos Aires, Argentina",
-     "lat": -34.6,
-     "lon": -58.38,
      "kind": "disembark",
      "day_confidence": "exact"
     }
@@ -225233,65 +223324,6 @@
   {
    "sailing_id": null,
    "ship_name": "Disney Adventure",
-   "departure_date": "2026-12-03",
-   "nights": 4,
-   "embark_port": "Singapore",
-   "itinerary": [
-    {
-     "day_offset": 0,
-     "date": "2026-12-03",
-     "port_id": "singapore",
-     "port_name": "Singapore",
-     "lat": 1.30834,
-     "lon": 103.85193,
-     "kind": "embark",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 1,
-     "date": "2026-12-04",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 2,
-     "date": "2026-12-05",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 3,
-     "date": "2026-12-06",
-     "port_id": null,
-     "port_name": null,
-     "lat": null,
-     "lon": null,
-     "kind": "sea",
-     "day_confidence": "exact"
-    },
-    {
-     "day_offset": 4,
-     "date": "2026-12-07",
-     "port_id": "singapore",
-     "port_name": "Singapore",
-     "lat": 1.30834,
-     "lon": 103.85193,
-     "kind": "disembark",
-     "day_confidence": "exact"
-    }
-   ]
-  },
-  {
-   "sailing_id": null,
-   "ship_name": "Disney Adventure",
    "departure_date": "2026-12-07",
    "nights": 3,
    "embark_port": "Singapore",
@@ -231898,6 +229930,4052 @@
      "port_name": "Galveston",
      "lat": 29.30693,
      "lon": -94.79952,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2026-12-05",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-05",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-06",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-08",
+     "port_id": "st-thomas",
+     "port_name": "St. Thomas",
+     "lat": 18.34899,
+     "lon": -64.93042,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-09",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2026-12-10",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2026-12-11",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2026-12-12",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2026-12-12",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-12",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-13",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-14",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-15",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-16",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2026-12-17",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2026-12-18",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2026-12-19",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2026-12-19",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-19",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-20",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-21",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-22",
+     "port_id": "st-thomas",
+     "port_name": "St. Thomas",
+     "lat": 18.34899,
+     "lon": -64.93042,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-23",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2026-12-24",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2026-12-25",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2026-12-26",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2026-12-26",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-26",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-27",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-28",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-29",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-30",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2026-12-31",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-01-01",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-01-02",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-01-02",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-02",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-03",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-05",
+     "port_id": "st-thomas",
+     "port_name": "St. Thomas",
+     "lat": 18.34899,
+     "lon": -64.93042,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-06",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-01-08",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-01-09",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-01-09",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-09",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-10",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-11",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-12",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-13",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-14",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-01-15",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-01-16",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-01-16",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-16",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-17",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-18",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-19",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-20",
+     "port_id": "san-juan",
+     "port_name": "San Juan",
+     "lat": 18.47,
+     "lon": -66.11,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-21",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-01-22",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-01-23",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-01-23",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-23",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-24",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-25",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-26",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-27",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-28",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-01-29",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-01-30",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-01-30",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-30",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-31",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-01",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-02",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-03",
+     "port_id": "st-thomas",
+     "port_name": "St. Thomas",
+     "lat": 18.34899,
+     "lon": -64.93042,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-02-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-02-05",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-02-06",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-02-06",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-06",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-08",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-09",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-10",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-02-11",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-02-12",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-02-13",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-02-13",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-13",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-14",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-15",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-16",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-17",
+     "port_id": "st-thomas",
+     "port_name": "St. Thomas",
+     "lat": 18.34899,
+     "lon": -64.93042,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-02-18",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-02-19",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-02-20",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-02-20",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-20",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-21",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-22",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-23",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-24",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-02-25",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-02-26",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-02-27",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-02-27",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-27",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-28",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-03-01",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-02",
+     "port_id": "tortola",
+     "port_name": "Road Town, Tortola",
+     "lat": 18.42878,
+     "lon": -64.61324,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-03-03",
+     "port_id": "san-juan",
+     "port_name": "San Juan",
+     "lat": 18.47,
+     "lon": -66.11,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-03-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-03-05",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-03-06",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Treasure",
+   "departure_date": "2027-03-06",
+   "nights": 7,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-03-06",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-03-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-03-08",
+     "port_id": "cozumel",
+     "port_name": "Cozumel",
+     "lat": 20.47897,
+     "lon": -86.9735,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-09",
+     "port_id": "grand-cayman-island",
+     "port_name": "Grand Cayman Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-03-10",
+     "port_id": "falmouth",
+     "port_name": "Falmouth",
+     "lat": 18.49221,
+     "lon": -77.65374,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-03-11",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-03-12",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-03-13",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-04",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-04",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-05",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-06",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-07",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-07",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-07",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-08",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-09",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-10",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-11",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-11",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-11",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-12",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-13",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-14",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-14",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-14",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-15",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-16",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-17",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-18",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-18",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-18",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-19",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-20",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-21",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-21",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-21",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-22",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-23",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-24",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-24",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-24",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-25",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-26",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-27",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-28",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-28",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-28",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-29",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-30",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-31",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2026-12-31",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-31",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-01",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-02",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-03",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-04",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-04",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-04",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-05",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-06",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-07",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-08",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-08",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-08",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-09",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-10",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-11",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-11",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-11",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-12",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-13",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-14",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-15",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-15",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-15",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-16",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-17",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-18",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-18",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-18",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-19",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-20",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-21",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-22",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-22",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-22",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-23",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-24",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-25",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-25",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-25",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-26",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-27",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-28",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-29",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-01-29",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-29",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-30",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-31",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-01",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-01",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-01",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-02",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-03",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-05",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-05",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-05",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-06",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-07",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-08",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-08",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-08",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-09",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-10",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-11",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-12",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-12",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-12",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-13",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-14",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-15",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-15",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-15",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-16",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-17",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-18",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-19",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-19",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-19",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-20",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-21",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-22",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-22",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-22",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-23",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-24",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-25",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-26",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-02-26",
+   "nights": 3,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-26",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-27",
+     "port_id": "nassau",
+     "port_name": "Nassau",
+     "lat": 25.07895,
+     "lon": -77.341,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-28",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-01",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wish",
+   "departure_date": "2027-03-01",
+   "nights": 4,
+   "embark_port": "Port Canaveral",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-03-01",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-03-02",
+     "port_id": "disney-castaway-cay",
+     "port_name": "Disney Castaway Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-03-03",
+     "port_id": "disney-lookout-cay",
+     "port_name": "Disney Lookout Cay",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-03-05",
+     "port_id": "port-canaveral",
+     "port_name": "Port Canaveral",
+     "lat": 28.405,
+     "lon": -80.61497,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-04",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-04",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-05",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-06",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-07",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-07",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-07",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-08",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-09",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-10",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-11",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-11",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-11",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-12",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-13",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-14",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-15",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-16",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-17",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-18",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-18",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-18",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-19",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-20",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-21",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-22",
+   "nights": 7,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-23",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-24",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2026-12-25",
+     "port_id": "cabo-san-lucas",
+     "port_name": "Cabo San Lucas",
+     "lat": 22.89406,
+     "lon": -109.92628,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2026-12-26",
+     "port_id": "puerto-vallarta",
+     "port_name": "Puerto Vallarta",
+     "lat": 20.60841,
+     "lon": -105.23524,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2026-12-27",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2026-12-28",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2026-12-29",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2026-12-29",
+   "nights": 5,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2026-12-29",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2026-12-30",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2026-12-31",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-01",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-02",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-03",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-03",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-03",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-04",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-05",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-06",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-07",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-07",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-07",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-08",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-09",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-10",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-10",
+   "nights": 5,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-10",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-11",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-12",
+     "port_id": "cabo-san-lucas",
+     "port_name": "Cabo San Lucas",
+     "lat": 22.89406,
+     "lon": -109.92628,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-13",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-14",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-01-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-15",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-16",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-17",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-18",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-18",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-18",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-19",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-20",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-21",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-22",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-23",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-24",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-25",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-25",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-25",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-26",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-27",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-01-28",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-01-29",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-01-29",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-01-29",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-01-30",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-01-31",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-01",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-01",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-01",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-02",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-03",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-04",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-05",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-05",
+   "nights": 7,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-05",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-06",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-08",
+     "port_id": "puerto-vallarta",
+     "port_name": "Puerto Vallarta",
+     "lat": 20.60841,
+     "lon": -105.23524,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-09",
+     "port_id": "cabo-san-lucas",
+     "port_name": "Cabo San Lucas",
+     "lat": 22.89406,
+     "lon": -109.92628,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 5,
+     "date": "2027-02-10",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 6,
+     "date": "2027-02-11",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 7,
+     "date": "2027-02-12",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-12",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-12",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-13",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-14",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-15",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-15",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-16",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-17",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-18",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-19",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-19",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-19",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-20",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-21",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-22",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-22",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-23",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-24",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-02-25",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-02-26",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-02-26",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-02-26",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-02-27",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-02-28",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-01",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-03-01",
+   "nights": 4,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-03-01",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-03-02",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-03-03",
+     "port_id": "santa-catalina-island",
+     "port_name": "Santa Catalina Island",
+     "lat": null,
+     "lon": null,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-04",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 4,
+     "date": "2027-03-05",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "disembark",
+     "day_confidence": "exact"
+    }
+   ]
+  },
+  {
+   "sailing_id": null,
+   "ship_name": "Disney Wonder",
+   "departure_date": "2027-03-05",
+   "nights": 3,
+   "embark_port": "San Diego",
+   "itinerary": [
+    {
+     "day_offset": 0,
+     "date": "2027-03-05",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
+     "kind": "embark",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 1,
+     "date": "2027-03-06",
+     "port_id": "ensenada",
+     "port_name": "Ensenada",
+     "lat": 31.86427,
+     "lon": -116.6145,
+     "kind": "call",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 2,
+     "date": "2027-03-07",
+     "port_id": null,
+     "port_name": null,
+     "lat": null,
+     "lon": null,
+     "kind": "sea",
+     "day_confidence": "exact"
+    },
+    {
+     "day_offset": 3,
+     "date": "2027-03-08",
+     "port_id": "san-diego",
+     "port_name": "San Diego",
+     "lat": 32.71,
+     "lon": -117.17,
      "kind": "disembark",
      "day_confidence": "exact"
     }
