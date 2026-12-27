@@ -109,10 +109,13 @@ window.SAIL_T = {
   planPort: "規劃這個停靠日",
   fullFinder: "開啟完整行程搜尋",
   noSailings: "這艘船尚無行程資料。",
-  plannerUrl: "../ports.html"
+  plannerUrl: "../ports.html",
+  pastSailings: "過去的行程",
+  noUpcoming: "這艘船目前沒有即將出發的行程。"
 };
 </script>
-<script src="../sailings.js"></script>
+<script src="../port-data.js?v=3"></script>
+<script src="../sailings.js?v=7"></script>
 <script>
 (function(){
   var F = window.SailFinder, T = F.getT();
@@ -133,7 +136,7 @@ window.SAIL_T = {
       results.innerHTML = head + '<div class="ship-note"><p>' + T.comingSoon + "</p></div>";
       return;
     }
-    results.innerHTML = head + sailings.map(function(s, i){ return F.sailingCard(s, i); }).join("");
+    results.innerHTML = head + F.sailingsListHtml(sailings, {line: lineSlug, ship: shipId});
   }
 
   F.loadData().then(function(){
@@ -144,10 +147,33 @@ window.SAIL_T = {
     };
     shipSel.onchange = function(){ render(lineSel.value, shipSel.value); };
     var q = new URLSearchParams(location.search);
-    if (q.get("line") && F.LINE_NAMES[q.get("line")]){
-      lineSel.value = q.get("line");
-      F.shipOptions(shipSel, lineSel.value);
-      if (q.get("ship")){ shipSel.value = q.get("ship"); render(lineSel.value, shipSel.value); }
+    var hq = new URLSearchParams(location.hash.replace("#", ""));
+    var line = q.get("line") || hq.get("line");
+    var ship = q.get("ship") || hq.get("ship");
+    var sailIdx = q.get("sailing") || hq.get("sailing");
+    var bare = location.hash.match(/sailing-(\d+)/);
+    if (sailIdx === null && bare) sailIdx = bare[1];
+    if ((!line || !ship) && sailIdx !== null) {
+      var resolved = F.resolveBareSailing(parseInt(sailIdx, 10));
+      if (resolved) { line = resolved.line; ship = resolved.ship; }
+    }
+    if (line && F.LINE_NAMES[line]){
+      lineSel.value = line;
+      F.shipOptions(shipSel, line);
+      if (ship){ shipSel.value = ship; render(line, ship); }
+      if (sailIdx !== null) {
+        var tries = 0;
+        var timer = setInterval(function(){
+          var headEl = document.querySelector('.sail-head[data-idx="' + sailIdx + '"]');
+          if (headEl) {
+            clearInterval(timer);
+            var det = headEl.closest("details");
+            if (det) det.open = true;
+            headEl.click();
+            headEl.scrollIntoView({block: "start"});
+          } else if (++tries > 20) clearInterval(timer);
+        }, 150);
+      }
     }
   }).catch(function(){
     results.innerHTML = "<p>行程資料載入失敗——請再試一次。</p>";

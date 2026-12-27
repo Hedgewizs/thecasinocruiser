@@ -196,6 +196,25 @@ const PORTS = [
   do:["Hike to the hilltop lookout — the whole island in one view","Snorkel the reef right off the beach","Village visit: meet locals in one of Fiji's smallest communities"]},
  {id:"kailua-kona", name:"Kailua-Kona", country:"Hawaii, USA", region:"Hawaii", lat:19.64, lon:-156.00, merch:null, alias:"kona",
   do:["Manta ray night snorkel — the signature Kona experience","Pu'uhonua o Honaunau (Place of Refuge) national park","Ali'i Drive: coffee farms + historic Kailua village"]},
+ // Asia
+ {id:"singapore", name:"Singapore", country:"Singapore", region:"Asia", lat:1.27, lon:103.86, merch:null,
+  do:["Gardens by the Bay + Marina Bay Sands area — the easy greatest-hits half day","Hawker lunch: Maxwell Food Centre or Lau Pa Sat, bring small bills","MRT from Marina South Pier makes DIY simple; taxis/Grab if the day is short"]},
+ {id:"laem-chabang-bangkok", name:"Laem Chabang (Bangkok)", country:"Thailand", region:"Asia", lat:13.08, lon:100.88, merch:null,
+  do:["Pattaya is the close play (~40 min): beach promenade, Central Festival, city viewpoint","Bangkok is 2+ hours each way — only with a ship tour or a very long call","Sanctuary of Truth in north Pattaya if you want one big sight nearby"]},
+ {id:"koh-samui", name:"Ko Samui", country:"Thailand", region:"Asia", lat:9.54, lon:99.93, merch:null,
+  do:["Fisherman's Village in Bophut: beachside lunch + market stalls","Chaweng Beach for the classic sand-and-swim stop","Big Buddha (Wat Phra Yai), a short ride from the Nathon tender pier"]},
+ {id:"sihanoukville", name:"Sihanoukville", country:"Cambodia", region:"Asia", lat:10.63, lon:103.51, merch:null,
+  do:["Otres Beach for a quieter sand day than the town beaches","Tuk-tuk into town for the market + a seafood lunch","Koh Rong ferry only if your call is long — island time runs slow"]},
+ {id:"phu-my-ho-chi-minh-city", name:"Phu My (Ho Chi Minh City)", country:"Vietnam", region:"Asia", lat:10.58, lon:107.07, merch:null,
+  do:["Ho Chi Minh City is ~1.5 hrs: Ben Thanh Market, War Remnants Museum, the old Post Office","Ship tour earns its keep here — the drive eats DIY buffer fast","Closer option: Ba Ria local market + Vung Tau beach if you skip the city"]},
+ {id:"penang", name:"Penang", country:"Malaysia", region:"Asia", lat:5.41, lon:100.34, merch:null,
+  do:["George Town street art + clan jetties — walkable from the pier","Hawker crawl: char kway teow, assam laksa, cendol for dessert","Penang Hill funicular if the queue is short; Kek Lok Si if you taxi"]},
+ {id:"phuket", name:"Phuket", country:"Thailand", region:"Asia", lat:7.97, lon:98.41, merch:null,
+  do:["Phuket Old Town: Sino-Portuguese shophouses + Sunday walking street","Big Buddha viewpoint, then a beach stop on the way back","Phi Phi speedboats are tight on a port day — only on a ship tour"]},
+ {id:"langkawi", name:"Langkawi", country:"Malaysia", region:"Asia", lat:6.24, lon:99.67, merch:null,
+  do:["Langkawi Cable Car + Sky Bridge — go first, clouds and queues build","Pantai Cenang for beach time + duty-free shopping","Island-hopping boat tour if you want the water day"]},
+ {id:"port-klang", name:"Port Klang", country:"Malaysia", region:"Asia", lat:2.98, lon:101.36, merch:null,
+  do:["Kuala Lumpur is ~1 hr+: Petronas Towers + KLCC, Batu Caves on the way","Train from Port Klang is cheap but slow — taxi/Grab or a ship tour protects the day","Staying local? Klang is famous for bak kut teh (herbal pork soup)"]},
 ];
 const PORT_BY_ID = Object.fromEntries(PORTS.map(p => [p.id, p]));
 

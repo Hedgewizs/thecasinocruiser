@@ -304,7 +304,7 @@
   <p>© 2026 The Casino Cruiser. Gamble responsibly: set a budget, never chase losses, and only play what you can afford to lose.</p>
 </div></footer>
 
-<script src="sailings.js?v=5"></script>
+<script src="sailings.js?v=7"></script>
 <script>
 (function(){
   var F = window.SailFinder, T = F.getT();
@@ -323,11 +323,15 @@
       res.innerHTML = '<div class="hero-sail">' + head + '<div class="hs-row">' + T.comingSoon + "</div></div>";
       return;
     }
+    var pastCount = 0;
     var rows = sailings.map(function(sa, i){
+      if (F.isPastSailing(sa)) { pastCount++; return ""; }
       var last = sa.itinerary[sa.itinerary.length-1];
       return '<a class="hs-row hs-link" href="sailings.html#line=' + lineSlug + '&ship=' + shipId + '&sailing=' + i + '">' + T.departs + " " + F.fmtDate(sa.departure_date) + " · " + sa.nights + " " + T.nights +
         " · " + sa.embark_port + " → " + (last.port_name || "") + " →</a>";
     }).join("");
+    if (!rows && pastCount) rows = '<div class="hs-row">' + (T.noUpcoming || "No current or upcoming sailings staged for this ship yet.") + "</div>";
+    if (pastCount) rows += '<div class="hs-row">' + (T.pastSailings || "Past sailings") + " (" + pastCount + ') — in the full finder</div>';
     res.innerHTML = '<div class="hero-sail">' + head + rows +
       '<div class="hs-row"><a href="sailings.html?line=' + lineSlug + "&ship=" + shipId + '">' + T.viewItin + " →</a></div></div>";
   }

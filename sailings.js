@@ -37,7 +37,9 @@ var T = window.SAIL_T || {
   planPort: "Plan this port day",
   fullFinder: "Open the full sailing finder",
   noSailings: "No staged sailings for this ship yet.",
-  plannerUrl: "ports.html"
+  plannerUrl: "ports.html",
+  pastSailings: "Past sailings",
+  noUpcoming: "No current or upcoming sailings staged for this ship yet."
 };
 
 var data = { ships: null, sailings: null };
@@ -126,6 +128,48 @@ function findPortInfo(day){
   return null;
 }
 
+function dayDate(s, d){
+  if (d.date) return d.date;
+  var dt = new Date(s.departure_date + "T00:00:00");
+  dt.setDate(dt.getDate() + (d.day_offset || 0));
+  return dt.toISOString().slice(0,10);
+}
+
+function sailingEnd(s){
+  if (!s.itinerary.length) return s.departure_date;
+  return dayDate(s, s.itinerary[s.itinerary.length - 1]);
+}
+
+function todayStr(){
+  // Local calendar date (not toISOString: for timezones ahead of UTC,
+  // local midnight converts back to the previous UTC date)
+  var t = new Date();
+  function p(n){ return (n < 10 ? "0" : "") + n; }
+  return t.getFullYear() + "-" + p(t.getMonth() + 1) + "-" + p(t.getDate());
+}
+
+/* A sailing is "past" once its final (disembark) day is before today. */
+function isPastSailing(s){
+  return sailingEnd(s) < todayStr();
+}
+
+/* "Plan this port day" target: the next port day with a guide, counting
+   today; for a future sailing, its first guided port day; for a finished
+   sailing, its first guided port day. Falls back to null (plain planner). */
+function planTarget(s){
+  var cands = [];
+  for (var i = 0; i < s.itinerary.length; i++){
+    var d = s.itinerary[i];
+    if (d.kind !== "call" && d.kind !== "embark" && d.kind !== "disembark") continue;
+    var info = findPortInfo(d);
+    if (info) cands.push({ info: info, date: dayDate(s, d), name: d.port_name });
+  }
+  if (!cands.length) return null;
+  var ts = todayStr();
+  for (var j = 0; j < cands.length; j++) if (cands[j].date >= ts) return cands[j];
+  return cands[0];
+}
+
 function dayRow(day){
   var label = T[KIND_LABEL[day.kind] || "portDay"];
   var badge = '<span class="day-badge kind-' + day.kind + '">' + label + "</span>";
@@ -185,7 +229,7 @@ function liveStatus(s){
   if (dayNum < 1 || dayNum > s.nights) return null;
   var total = s.nights;
   var todayEntry = null, nextCall = null;
-  var todayStr = today.toISOString().slice(0,10);
+  var tsStr = todayStr();
   // itinerary dates may be explicit; fall back to day_offset
   for (var i = 0; i < s.itinerary.length; i++){
     var d = s.itinerary[i];
@@ -193,8 +237,8 @@ function liveStatus(s){
       var dt = new Date(dep); dt.setDate(dt.getDate() + (d.day_offset || 0));
       return dt.toISOString().slice(0,10);
     })();
-    if (ds === todayStr) todayEntry = d;
-    if (ds > todayStr && (d.kind === "call" || d.kind === "embark") && !nextCall) nextCall = {day: d, date: ds};
+    if (ds === tsStr) todayEntry = d;
+    if (ds > tsStr && (d.kind === "call" || d.kind === "embark") && !nextCall) nextCall = {day: d, date: ds};
   }
   var status = todayEntry
     ? (todayEntry.kind === "sea" ? T.seaDay : (todayEntry.port_name || T.portDay))
@@ -211,13 +255,15 @@ function liveBadgeHtml(live){
     ' · Today: <strong>' + live.status + "</strong></div>" + next;
 }
 
-function sailingCard(s, idx){
+function sailingCard(s, idx, ctx){
   var calls = s.itinerary.filter(function(d){ return d.kind === "call"; }).length;
   var last = s.itinerary[s.itinerary.length - 1];
   var disembark = last.port_name || "";
   var live = liveStatus(s);
+  var ctxAttrs = (ctx && ctx.line && ctx.ship)
+    ? ' data-line="' + ctx.line + '" data-ship="' + ctx.ship + '"' : "";
   var html = '<div class="sailing-card" id="sailing-' + idx + '">' +
-    '<div class="sail-head toggle-itin" data-idx="' + idx + '" style="cursor:pointer">' +
+    '<div class="sail-head toggle-itin" data-idx="' + idx + '"' + ctxAttrs + ' style="cursor:pointer">' +
     '<h3>' + s.ship_name + "</h3>" + liveBadgeHtml(live) +
     '<p class="sail-meta">' + T.departs + " " + fmtDate(s.departure_date) + " · " + s.nights + " " + T.nights +
     " · " + s.embark_port + " → " + disembark + " · " + calls + " " + T.portCalls + "</p>" +
@@ -226,9 +272,62 @@ function sailingCard(s, idx){
     '<div class="itin" id="itin-' + idx + '" style="display:none">' +
       itinHtml(s) +
       '<p class="wx-note">' + T.wxStatic + '</p>' +
-      '<p class="wx-note"><a href="' + T.plannerUrl + '">' + T.planPort + " →</a></p>" +
+      (function(){
+        var pt = planTarget(s);
+        if (!pt) return '<p class="wx-note"><a href="' + T.plannerUrl + '">' + T.planPort + " →</a></p>";
+        return '<p class="wx-note"><a href="' + T.plannerUrl + "#" + pt.info.id + "|" + pt.date + '">' +
+          T.planPort + ": " + pt.name + " · " + fmtDate(pt.date) + " →</a></p>";
+      })() +
     "</div></div>";
   return html;
+}
+
+/* Display list for one ship: live + upcoming sailings first (soonest
+   first), past sailings collapsed behind one line at the bottom so they
+   take almost no space but old links/history stay reachable. Card
+   indexes stay the original positions in the ship's full list, so
+   existing #sailing-N links keep pointing at the same sailing. */
+function sailingsListHtml(sailings, ctx){
+  var entries = sailings.map(function(s, i){ return { s: s, idx: i }; });
+  var current = entries.filter(function(e){ return !isPastSailing(e.s); });
+  var past = entries.filter(function(e){ return isPastSailing(e.s); });
+  current.sort(function(a, b){ return a.s.departure_date < b.s.departure_date ? -1 : 1; });
+  past.sort(function(a, b){ return a.s.departure_date > b.s.departure_date ? -1 : 1; });
+  var html = "";
+  if (!current.length && past.length)
+    html += '<div class="ship-note"><p>' + T.noUpcoming + "</p></div>";
+  html += current.map(function(e){ return sailingCard(e.s, e.idx, ctx); }).join("");
+  if (past.length){
+    html += '<details class="past-sailings" style="margin:18px 0">' +
+      '<summary style="cursor:pointer;font-weight:700;padding:10px 4px">' +
+      T.pastSailings + " (" + past.length + ')</summary>' +
+      past.map(function(e){ return sailingCard(e.s, e.idx, ctx); }).join("") +
+      "</details>";
+  }
+  return html;
+}
+
+/* Legacy bare links like #sailing-4 carry no line/ship. Resolve the most
+   plausible sailing at that per-ship index: a live sailing wins, then the
+   soonest upcoming one, then the most recent past one. */
+function resolveBareSailing(n){
+  var best = null;
+  Object.keys(LINE_NAMES).forEach(function(lineSlug){
+    (data.ships[lineSlug] || []).forEach(function(ship){
+      var list = sailingsFor(lineSlug, ship.id);
+      if (n >= list.length) return;
+      var s = list[n];
+      var end = sailingEnd(s), ts = todayStr();
+      var score = end < ts ? 1 : (s.departure_date <= ts ? 3 : 2);
+      var cand = { line: lineSlug, ship: ship.id, idx: n, score: score,
+                   dep: s.departure_date, end: end };
+      if (!best || cand.score > best.score ||
+          (cand.score === best.score && score === 3 && cand.dep > best.dep) ||
+          (cand.score === best.score && score === 2 && cand.dep < best.dep) ||
+          (cand.score === best.score && score === 1 && cand.end > best.end)) best = cand;
+    });
+  });
+  return best;
 }
 
 function bindToggle(root){
@@ -243,24 +342,23 @@ function bindToggle(root){
     var go = b.querySelector(".sail-go");
     if (go) go.textContent = open ? T.viewItin + " →" : T.hideItin + " ↑";
     if (!open) {
-      // Update URL hash for deep-linking
-      history.replaceState(null, "", "#sailing-" + b.dataset.idx);
+      // Update URL hash for deep-linking (full line/ship context, so the
+      // link works when shared or reopened cold)
+      if (b.dataset.line && b.dataset.ship) {
+        history.replaceState(null, "", "#line=" + b.dataset.line + "&ship=" + b.dataset.ship + "&sailing=" + b.dataset.idx);
+      } else {
+        history.replaceState(null, "", "#sailing-" + b.dataset.idx);
+      }
     }
   });
-  // Deep-link: open sailing from URL hash on load
-  var h = location.hash.match(/sailing-(\d+)/);
-  if (h) {
-    var head = document.querySelector('.sail-head[data-idx="' + h[1] + '"]');
-    if (head) {
-      setTimeout(function(){ head.click(); head.scrollIntoView({block: "start"}); }, 300);
-    }
-  }
 }
 
 window.SailFinder = {
   LINE_NAMES: LINE_NAMES, loadData: loadData, lineOptions: lineOptions,
   shipOptions: shipOptions, findShip: findShip, sailingsFor: sailingsFor,
-  sailingCard: sailingCard, fmtCap: fmtCap, fmtDate: fmtDate,
+  sailingCard: sailingCard, sailingsListHtml: sailingsListHtml,
+  isPastSailing: isPastSailing, resolveBareSailing: resolveBareSailing,
+  fmtCap: fmtCap, fmtDate: fmtDate,
   bindToggle: bindToggle, getT: function(){ return T; }
 };
 })();
