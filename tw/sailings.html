@@ -115,7 +115,7 @@ window.SAIL_T = {
 };
 </script>
 <script src="../port-data.js?v=3"></script>
-<script src="../sailings.js?v=7"></script>
+<script src="../sailings.js?v=8"></script>
 <script>
 (function(){
   var F = window.SailFinder, T = F.getT();
@@ -154,8 +154,28 @@ window.SAIL_T = {
     var bare = location.hash.match(/sailing-(\d+)/);
     if (sailIdx === null && bare) sailIdx = bare[1];
     if ((!line || !ship) && sailIdx !== null) {
-      var resolved = F.resolveBareSailing(parseInt(sailIdx, 10));
-      if (resolved) { line = resolved.line; ship = resolved.ship; }
+      var cands = F.bareCandidates(parseInt(sailIdx, 10));
+      if (cands.length === 1) { line = cands[0].line; ship = cands[0].ship; }
+      else if (cands.length > 1) {
+        results.innerHTML = '<div class="ship-note"><h3>哪一艘船？</h3>' +
+          '<p class="sail-meta">這個連結沒有註明船隻，目前有 ' + cands.length +
+          ' 艘航行中的船符合。請點選你的船：</p>' +
+          cands.map(function(c){
+            var cShip = F.findShip(c.line, c.ship);
+            var cList = F.sailingsFor(c.line, c.ship);
+            var cSail = cList[c.idx];
+            var cLast = cSail.itinerary[cSail.itinerary.length - 1];
+            return '<p><a href="#line=' + c.line + '&ship=' + c.ship + '&sailing=' + c.idx +
+              '" onclick="location.hash=this.getAttribute(\'href\').slice(1);location.reload();return false;">' +
+              (cShip ? cShip.name : c.ship) + ' — ' + F.fmtDate(cSail.departure_date) + ' · ' +
+              cSail.nights + ' ' + T.nights + ' · ' + cSail.embark_port + ' → ' +
+              (cLast.port_name || '') + '</a></p>';
+          }).join("") + '</div>';
+        return;
+      } else {
+        var resolved = F.resolveBareSailing(parseInt(sailIdx, 10));
+        if (resolved) { line = resolved.line; ship = resolved.ship; }
+      }
     }
     if (line && F.LINE_NAMES[line]){
       lineSel.value = line;

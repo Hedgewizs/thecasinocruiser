@@ -310,6 +310,32 @@ function sailingsListHtml(sailings, ctx){
 /* Legacy bare links like #sailing-4 carry no line/ship. Resolve the most
    plausible sailing at that per-ship index: a live sailing wins, then the
    soonest upcoming one, then the most recent past one. */
+/* All plausible live matches for a bare #sailing-N link: sailings at that
+   index that are underway today (score 4) or depart today (score 3),
+   most recently departed first. A bare link can match several ships at
+   once — when it does, the page shows a one-tap chooser instead of
+   guessing wrong. */
+function bareCandidates(n){
+  var ts = todayStr();
+  var out = [];
+  Object.keys(LINE_NAMES).forEach(function(lineSlug){
+    (data.ships[lineSlug] || []).forEach(function(ship){
+      var list = sailingsFor(lineSlug, ship.id);
+      if (n >= list.length) return;
+      var s = list[n];
+      var end = sailingEnd(s);
+      var score = end < ts ? 1 : (s.departure_date > ts ? 2 : (s.departure_date === ts ? 3 : 4));
+      if (score >= 3) out.push({ line: lineSlug, ship: ship.id, idx: n, score: score,
+                                 dep: s.departure_date, end: end });
+    });
+  });
+  out.sort(function(a, b){
+    if (b.score !== a.score) return b.score - a.score;
+    return a.dep > b.dep ? -1 : 1;
+  });
+  return out;
+}
+
 function resolveBareSailing(n){
   var best = null;
   Object.keys(LINE_NAMES).forEach(function(lineSlug){
@@ -318,11 +344,14 @@ function resolveBareSailing(n){
       if (n >= list.length) return;
       var s = list[n];
       var end = sailingEnd(s), ts = todayStr();
-      var score = end < ts ? 1 : (s.departure_date <= ts ? 3 : 2);
+      // Scores: 4 = underway (departed before today, still sailing),
+      // 3 = departs today, 2 = upcoming, 1 = past. Someone sharing a bare
+      // link mid-cruise means the underway one, not a ship leaving today.
+      var score = end < ts ? 1 : (s.departure_date > ts ? 2 : (s.departure_date === ts ? 3 : 4));
       var cand = { line: lineSlug, ship: ship.id, idx: n, score: score,
                    dep: s.departure_date, end: end };
       if (!best || cand.score > best.score ||
-          (cand.score === best.score && score === 3 && cand.dep > best.dep) ||
+          (cand.score === best.score && score === 4 && cand.dep > best.dep) ||
           (cand.score === best.score && score === 2 && cand.dep < best.dep) ||
           (cand.score === best.score && score === 1 && cand.end > best.end)) best = cand;
     });
@@ -358,6 +387,7 @@ window.SailFinder = {
   shipOptions: shipOptions, findShip: findShip, sailingsFor: sailingsFor,
   sailingCard: sailingCard, sailingsListHtml: sailingsListHtml,
   isPastSailing: isPastSailing, resolveBareSailing: resolveBareSailing,
+  bareCandidates: bareCandidates,
   fmtCap: fmtCap, fmtDate: fmtDate,
   bindToggle: bindToggle, getT: function(){ return T; }
 };
