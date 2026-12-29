@@ -278,8 +278,38 @@
   <p>© 2026 The Casino Cruiser. Juega con responsabilidad: fija un presupuesto, nunca persigas pérdidas y apuesta solo lo que puedas permitirte perder.</p>
 </div></footer>
 
-<script>window.SAIL_DATA_PREFIX = "../data/";</script>
-<script src="sailings.js?v=5"></script>
+<script>
+window.SAIL_DATA_PREFIX = "../data/";
+window.SAIL_T = {
+  pickLine: "1 · Elige tu línea de cruceros",
+  pickShip: "2 · Elige tu barco",
+  shipCapacity: "pasajeros",
+  comingSoon: "Los itinerarios en vivo de este barco llegarán pronto; vuelve a visitarnos.",
+  nights: "noches",
+  departs: "Zarpa",
+  portCalls: "escalas",
+  viewItin: "Ver itinerario día por día",
+  hideItin: "Ocultar itinerario",
+  embark: "Embarque",
+  disembark: "Desembarque",
+  portDay: "Día de puerto",
+  scenic: "Navegación panorámica",
+  seaDay: "En alta mar",
+  wxSoon: "El pronóstico abre ~16 días antes.",
+  wxFail: "Clima no disponible por ahora.",
+  wxStatic: "Esta edición estática no ofrece pronósticos en vivo — consulta la app de tu naviera más cerca de la salida.",
+  planPort: "Planifica este día de puerto",
+  fullFinder: "Abrir el buscador completo de salidas",
+  noSailings: "Aún no hay salidas programadas para este barco.",
+  plannerUrl: "ports.html",
+  pastSailings: "Salidas pasadas",
+  noUpcoming: "Aún no hay salidas actuales o próximas para este barco.",
+  loading: "Cargando datos de salidas…",
+  loadFail: "No se pudieron cargar los datos de salidas; inténtalo de nuevo.",
+  retry: "Reintentar"
+};
+</script>
+<script src="../sailings.js?v=9"></script>
 <script>
 (function(){
   var F = window.SailFinder, T = F.getT();
@@ -298,11 +328,15 @@
       res.innerHTML = '<div class="hero-sail">' + head + '<div class="hs-row">' + T.comingSoon + "</div></div>";
       return;
     }
+    var pastCount = 0;
     var rows = sailings.map(function(sa, i){
+      if (F.isPastSailing(sa)) { pastCount++; return ""; }
       var last = sa.itinerary[sa.itinerary.length-1];
       return '<a class="hs-row hs-link" href="sailings.html#line=' + lineSlug + '&ship=' + shipId + '&sailing=' + i + '">' + T.departs + " " + F.fmtDate(sa.departure_date) + " · " + sa.nights + " " + T.nights +
         " · " + sa.embark_port + " → " + (last.port_name || "") + " →</a>";
     }).join("");
+    if (!rows && pastCount) rows = '<div class="hs-row">' + (T.noUpcoming || "Aún no hay salidas actuales o próximas para este barco.") + "</div>";
+    if (pastCount) rows += '<div class="hs-row">' + (T.pastSailings || "Salidas pasadas") + " (" + pastCount + ') — en el buscador completo</div>';
     res.innerHTML = '<div class="hero-sail">' + head + rows +
       '<div class="hs-row"><a href="sailings.html?line=' + lineSlug + "&ship=" + shipId + '">' + T.viewItin + " →</a></div></div>";
   }

@@ -39,26 +39,55 @@ var T = window.SAIL_T || {
   noSailings: "No staged sailings for this ship yet.",
   plannerUrl: "ports.html",
   pastSailings: "Past sailings",
-  noUpcoming: "No current or upcoming sailings staged for this ship yet."
+  noUpcoming: "No current or upcoming sailings staged for this ship yet.",
+  loading: "Loading sailing data…",
+  loadFail: "Could not load sailing data — please try again.",
+  retry: "Retry"
 };
 
 var data = { ships: null, sailings: null };
 
+/* Fetch JSON with a hard timeout and one retry, so a slow or hung
+   connection surfaces as an error the page can show (with a retry
+   button) instead of a finder that never finishes loading. */
+function fetchJson(url, attempt){
+  attempt = attempt || 0;
+  var ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 15000) : null;
+  return fetch(url, ctl ? { signal: ctl.signal } : undefined)
+    .then(function(r){
+      if (timer) clearTimeout(timer);
+      if (!r.ok) throw new Error(url + " HTTP " + r.status);
+      return r.json();
+    })
+    .catch(function(err){
+      if (timer) clearTimeout(timer);
+      if (attempt < 1) return fetchJson(url, attempt + 1);
+      throw err;
+    });
+}
+
+var loadPromise = null;
 function loadData(){
   if (data.ships) return Promise.resolve(data);
+  if (loadPromise) return loadPromise;
   var prefix = window.SAIL_DATA_PREFIX || "data/";
-  return Promise.all([
-    fetch(prefix + "ships.json").then(function(r){ return r.json(); }),
-    fetch(prefix + "sailings.json").then(function(r){ return r.json(); }),
-    fetch(prefix + "sailings-princess-1.json").then(function(r){ return r.json(); }),
-    fetch(prefix + "sailings-princess-2.json").then(function(r){ return r.json(); }),
-    fetch(prefix + "sailings-princess-3.json").then(function(r){ return r.json(); }),
-    fetch(prefix + "sailings-princess-4.json").then(function(r){ return r.json(); })
+  loadPromise = Promise.all([
+    fetchJson(prefix + "ships.json"),
+    fetchJson(prefix + "sailings.json"),
+    fetchJson(prefix + "sailings-princess-1.json"),
+    fetchJson(prefix + "sailings-princess-2.json"),
+    fetchJson(prefix + "sailings-princess-3.json"),
+    fetchJson(prefix + "sailings-princess-4.json")
   ]).then(function(res){
     data.ships = res[0]; data.sailings = res[1];
     data.sailings["princess-cruises"] = res[2].concat(res[3], res[4], res[5]);
     return data;
+  }).catch(function(err){
+    loadPromise = null; // allow the retry button to try again
+    throw err;
   });
+  return loadPromise;
 }
 
 function lineOptions(sel, placeholder){
@@ -128,11 +157,19 @@ function findPortInfo(day){
   return null;
 }
 
+/* Add days to a YYYY-MM-DD date in local calendar terms. Never use
+   toISOString() here: for timezones ahead of UTC it converts local
+   midnight back to the previous UTC date (the F3 shift). */
+function addDaysStr(ds, n){
+  var dt = new Date(ds + "T00:00:00");
+  dt.setDate(dt.getDate() + n);
+  function p(x){ return (x < 10 ? "0" : "") + x; }
+  return dt.getFullYear() + "-" + p(dt.getMonth() + 1) + "-" + p(dt.getDate());
+}
+
 function dayDate(s, d){
   if (d.date) return d.date;
-  var dt = new Date(s.departure_date + "T00:00:00");
-  dt.setDate(dt.getDate() + (d.day_offset || 0));
-  return dt.toISOString().slice(0,10);
+  return addDaysStr(s.departure_date, d.day_offset || 0);
 }
 
 function sailingEnd(s){
@@ -202,10 +239,7 @@ function seaStretchRow(days){
 function itinHtml(s){
   var dep = new Date(s.departure_date + "T00:00:00");
   var days = s.itinerary.map(function(d){
-    var ds = d.date || (function(){
-      var dt = new Date(dep); dt.setDate(dt.getDate() + (d.day_offset || 0));
-      return dt.toISOString().slice(0,10);
-    })();
+    var ds = d.date || addDaysStr(s.departure_date, d.day_offset || 0);
     var c = {}; for (var k in d) c[k] = d[k]; c.date = ds; return c;
   });
   var out = [], i = 0;
@@ -233,10 +267,7 @@ function liveStatus(s){
   // itinerary dates may be explicit; fall back to day_offset
   for (var i = 0; i < s.itinerary.length; i++){
     var d = s.itinerary[i];
-    var ds = d.date || (function(){
-      var dt = new Date(dep); dt.setDate(dt.getDate() + (d.day_offset || 0));
-      return dt.toISOString().slice(0,10);
-    })();
+    var ds = d.date || addDaysStr(s.departure_date, d.day_offset || 0);
     if (ds === tsStr) todayEntry = d;
     if (ds > tsStr && (d.kind === "call" || d.kind === "embark") && !nextCall) nextCall = {day: d, date: ds};
   }

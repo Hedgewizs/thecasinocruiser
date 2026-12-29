@@ -193,3 +193,10 @@ footer p { margin: 0 0 10px; max-width: 720px; }
   .gear-img{flex:0 0 auto;max-width:240px}
   .gear-main h2{font-size:19px}
 }
+
+/* Stage 3 draft: keyboard focus visibility + reduced motion */
+:focus-visible { outline: 3px solid var(--gold, #c9a227); outline-offset: 2px; }
+img { height: auto; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Find Your Sailing — Cruise Sailing Finder | The Casino Cruiser</title>
 <meta name="description" content="Search cruise sailings by line and ship. See day-by-day itineraries with port weather before you book.">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <style>
 .finder{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
 .finder select{flex:1 1 220px;padding:14px 16px;font-size:16px;border-radius:10px;border:2px solid var(--gold);background:#fff;color:var(--navy);font-weight:600}
@@ -89,7 +89,7 @@
 </div></footer>
 
 <script src="port-data.js?v=3"></script>
-<script src="sailings.js?v=8"></script>
+<script src="sailings.js?v=9"></script>
 <script>
 (function(){
   var F = window.SailFinder, T = F.getT();
@@ -113,7 +113,9 @@
     results.innerHTML = head + F.sailingsListHtml(sailings, {line: lineSlug, ship: shipId});
   }
 
-  F.loadData().then(function(){
+  function init(){
+    results.innerHTML = "<p>" + (T.loading || "Loading…") + "</p>";
+    F.loadData().then(function(){
     F.lineOptions(lineSel);
     lineSel.onchange = function(){
       F.shipOptions(shipSel, lineSel.value);
@@ -174,8 +176,16 @@
         }, 150);
       }
     }
-  }).catch(function(){
-    results.innerHTML = "<p>Could not load sailing data — please try again.</p>";
+    }).catch(function(){
+      results.innerHTML = "<p>" + (T.loadFail || "Could not load sailing data — please try again.") + '</p><p><button type="button" id="sail-retry">' + (T.retry || "Retry") + "</button></p>";
+      document.getElementById("sail-retry").onclick = init;
+    });
+  }
+  init();
+  window.addEventListener("hashchange", function(){
+    // Only re-route for finder deep links; a bare anchor change must
+    // not clobber the user's current line/ship selection.
+    if (/(^|[#&])(line|ship|sailing)=/.test(location.hash) || /sailing-\d+/.test(location.hash)) init();
   });
 })();
 </script>
